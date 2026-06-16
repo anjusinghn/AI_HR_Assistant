@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-community
+langchain-classic
+langchain-ollama
+langchain-text-splitters
+faiss-cpu
+pydantic
+ollama
